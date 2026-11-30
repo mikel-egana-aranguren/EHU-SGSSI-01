@@ -29,13 +29,13 @@ Mikel Egaña Aranguren
 
 # Definición
 
-> Area de la informática para la protección de la infraestructura computacional y todo lo vinculado con la misma. Para ello existen una serie de estándares, protocolos, métodos, reglas, herramientas y leyes concebidas para minimizar los posibles riesgos a la infraestructura o a la propia información
+> Area de la informática para la protección de la infraestructura computacional y todo lo vinculado con la misma. Se basa estándares, protocolos, métodos, reglas, herramientas y leyes concebidas para minimizar los posibles riesgos a la infraestructura o a la propia información
 
 <a class="citelink" href="https://es.wikipedia.org/wiki/Seguridad_informática">Wikipedia - Seguridad informática</a>
 
 La seguridad es un proceso, nunca se llega a la seguridad total
 
-La seguridad depende de la inversión que se tenga que hacer para implementar las medidas
+La seguridad depende de la inversión de recursos para implementar las medidas
 
 --- 
 
@@ -223,12 +223,45 @@ Vigilancia permanente. Edward Snowden. Grupo Planeta, 2019
 
 ---
 
-# Ejemplos: (IA - Guerra hibrida) Supermercados Francia
+# Ejemplos: (IA - Guerra híbrida) Supermercados Francia
 
 ![width:500px https://www.xataka.com/seguridad/riesgo-ia-no-va-a-parecerse-a-terminator-se-parecera-a-que-acaba-pasar-500-supermercados-franceses](pictures/francia.png)
 
 ---
 
-# TODO: 
+# Instituciones
 
-fuentes de informacion, modelo seguridad, ...
+* **[NIST](https://www.nist.gov/)**: Agencia del gobierno de EEUU que publica estándares y buenas prácticas de ciberseguridad (Ej. NIST Cybersecurity Framework)
+* **[OWASP](https://owasp.org/)**: Fundación sin ánimo de lucro centrada en la seguridad del software (Ej. OWASP Top 10)
+* **[INCIBE](https://www.incibe.es/)**: Instituto Nacional de Ciberseguridad de España
+* **[IZENPE](https://www.izenpe.eus/)**: Entidad de certificación digital del Gobierno Vasco
+
+---
+
+# Instituciones
+
+* **[IETF](https://www.ietf.org/)**: Internet Engineering Task Force, desarrolla los estándares técnicos de Internet (RFCs)
+* **[W3C](https://www.w3.org/)**: World Wide Web Consortium, define los estándares de la Web
+* **[ISO](https://www.iso.org/)**: Organización Internacional de Normalización, publica normas internacionales (Ej. ISO/IEC 27001)
+
+---
+
+# Fuentes información: CVE (Common Vulnerabilities and Exposures)
+
+Base de datos pública que asigna un identificador único a cada vulnerabilidad de seguridad conocida en software, hardware o sistemas informáticos. Referencia común para que fabricantes, investigadores y organizaciones puedan hablar de una misma vulnerabilidad utilizando el mismo identificador
+
+Incluye identificador, descripción, referencias a informes técnico y parches, puntuaciones de severidad (CVSS), etc.
+
+[CVE-2021-44228 (LOG4Shell)](https://nvd.nist.gov/vuln/detail/cve-2021-44228)
+
+---
+
+# Fuentes información CWE (Common Weakness Enumeration)
+
+Clasificación de debilidades o errores de diseño y programación que pueden dar lugar a vulnerabilidades de seguridad
+
+CVE describe una vulnerabilidad concreta encontrada en un producto específico, un CWE describe el tipo de error que la provoca
+
+[CVE-2021-44228 (LOG4Shell)](https://nvd.nist.gov/vuln/detail/cve-2021-44228) << [Improper Input Validation (CWE-20)](https://cwe.mitre.org/data/definitions/20.html)
+
+
