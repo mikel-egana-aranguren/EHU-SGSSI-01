@@ -12,6 +12,11 @@ style: |
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1rem;
   }
+  a.citelink {
+    font-size: 0.5em;
+    display: block;
+    text-align: right;
+  }
 ---
 
 # Introducción a SGSSI
@@ -22,15 +27,15 @@ Mikel Egaña Aranguren
 
 ---
 
-TODO: definicion
+# Definición
 
----
+> Area de la informática para la protección de la infraestructura computacional y todo lo vinculado con la misma. Para ello existen una serie de estándares, protocolos, métodos, reglas, herramientas y leyes concebidas para minimizar los posibles riesgos a la infraestructura o a la propia información
 
-TODO: proceso
+<a class="citelink" href="https://es.wikipedia.org/wiki/Seguridad_informática">Wikipedia - Seguridad informática</a>
 
---- 
+La seguridad es un proceso, nunca se llega a la seguridad total
 
-No TODO: responsables
+La seguridad depende de la inversión que se tenga que hacer para implementar las medidas
 
 --- 
 
@@ -208,7 +213,7 @@ Vigilancia permanente. Edward Snowden. Grupo Planeta, 2019
 
 # Ejemplos: (IA) PHP2Shell
 
-![width:500px https://www.php2shell.com](pictures/php2shell.png)
+![width:300px https://www.php2shell.com](pictures/php2shell.png)
 
 ---
 

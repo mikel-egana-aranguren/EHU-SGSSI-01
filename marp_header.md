@@ -12,6 +12,11 @@ style: |
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1rem;
   }
+  a.citelink {
+    font-size: 0.5em;
+    display: block;
+    text-align: right;
+  }
 ---
 
 # TITLE
