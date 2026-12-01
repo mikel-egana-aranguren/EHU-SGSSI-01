@@ -20,21 +20,20 @@ Clases y laboratorios de la asignatura Sistemas de Gestión de Seguridad de Sist
 
 ## Ejercicios
 
-(Acceder al archivo `*.md` en cada carpeta)
+(Acceder al archivo `ejercicios.md` en cada carpeta)
 
 ## Laboratorios
 
-(Acceder al archivo `*.md` en cada carpeta)
+(Acceder al archivo `laboratorio.md` en cada carpeta)
 
 ### Laboratorios básicos 
 
 No entran en examen pero son necesarios para completar la asignatura, ya que desarrollan temas que no se han visto antes en el grado.
 
-* [Git](Laboratorios/Git/Git.md)
-* [Docker](Laboratorios/Docker/Docker.md)
+* [Git](LaboratoriosBasicos/Git.md)
+* [Docker](LaboratoriosBasicos/Docker.md)
 * DevOps
 * Maven
-* [Servidor remoto Google Cloud](Laboratorios/Servidor_remoto_Google_Cloud/Servidor_remoto_Google_Cloud.md)
 
 ### Laboratorios de contenido 
 
@@ -43,6 +42,7 @@ Contienen material para el examen.
 * [Introducción al cifrado, esteganografía, algoritmos resumen](Laboratorios/Cifrado_introduccion/Cifrado_introduccion.md)
 * [Cifrado simétrico](Laboratorios/Cifrado_simetrico/Cifrado_simetrico.md)
 * [Cifrado asimétrico](Laboratorios/Cifrado_asimetrico/Cifrado_asimetrico.md)
+* [Servidor remoto Google Cloud](Laboratorios/Servidor_remoto_Google_Cloud/Servidor_remoto_Google_Cloud.md)
 * [Aplicaciones cifrado](Laboratorios/Cifrado_aplicaciones/Cifrado_aplicaciones.md)
 * [Bitcoin](Laboratorios/Bitcoin/Bitcoin.md)
 * [TOR](Laboratorios/TOR-ONION/TOR-ONION.md)
