@@ -2,20 +2,19 @@
 
 ## Requisitos previos
 
+- Máquina GNU/Linux: portátil, máquina virtual, o PC laboratorio (Entrar con credencial LDAP, solo usar usuario `lsi` si es necesario, mediante el comando `su - lsi`).
 - Editor de código. En Visual Studio Code, pulsando ctrl+mayus+v renderiza este archivo de manera amigable (Sobre todo para imágenes).
-- Máquina GNU/Linux: portátil, máquina virtual, o PC laboratorio (Entrar con credencial LDAP).
-- Archivos Docker.
-- Proyecto básico docker-compose disponible en GitHub.
+- Repositorio GitHub de asignatura: puedes subir los programas desarrollados en el laboratorio.
 
-## 1. Introduccion
+## Introducción
 
-[Docker](https://www.docker.com/) es una infraestructura de virtualización para GNU/Linux basada en contenedores. A diferencia de otras herramientas de virtualización como VirtualBox, el motor de Docker provee una capa intermedia entre los contenedores y el sistema operativo, de modo que no hay que virtualizar el sistema operativo “entero”, haciendo los contenedores mucho más ligeros. Es una herramienta muy popular que se usa para hacer despliegues de servicios fieles al entorno original, evitando asi el famoso "En mi local funciona" (pero en el de tu cliente no).
+[Docker](https://www.docker.com/) es una infraestructura de virtualización para GNU/Linux basada en contenedores. A diferencia de otras herramientas de virtualización como VirtualBox, el motor de Docker provee una capa intermedia entre los contenedores y el sistema operativo, de modo que no hay que virtualizar el sistema operativo "entero", haciendo los contenedores mucho más ligeros. Es una herramienta muy popular que se usa para hacer despliegues de servicios fieles al entorno original, evitando asi el famoso "En mi local funciona" (pero en el de tu cliente no).
 
 El elemento principal de Docker es la imagen: un archivo comprimido inmutable que contiene todo lo que necesita el servicio para funcionar (sistema, binarios, librerías, archivos, etc.). A partir de una imagen se pueden crear contenedores, que son ejecuciones aisladas, efímeras y mutables del servicio.
 
 Docker tambien ofrece la posibilidad de crear repositorios de imagenes: el repositorio oficial contiene imagenes oficiales que se pueden reusar para construir servicios específicos.
 
-## 2. Instalacion y configuracion
+## Instalación y configuración
 
 Para instalar Docker:
 
@@ -45,9 +44,9 @@ docker run hello-world
 
 ![Terminal Docker](docker_terminal.png)
 
-Para instalar docker compose solo en tu usuario:
+Para instalar docker compose solo en el usuario actual:
 
-- Descargar la última version de docker compose en el directorio $HOME
+- Descargar la última version de docker compose en el directorio `$HOME`:
 
 ```bash
 DOCKER_CONFIG=${DOCKER_CONFIG:-$HOME/.docker}
@@ -55,33 +54,33 @@ mkdir -p $DOCKER_CONFIG/cli-plugins
 curl -SL https://github.com/docker/compose/releases/download/v5.5.0/docker-compose-linux-x86_64 -o $DOCKER_CONFIG/cli-plugins/docker-compose
 ```
 
-Si quieres instalar docker compose en todo el sistema, sustituye `~/.docker/cli-plugin` por `/usr/local/lib/docker/cli-plugins`
+Para instalar docker compose en todo el sistema: `~/.docker/cli-plugin` por `/usr/local/lib/docker/cli-plugins`.
 
-Si quieres descargarlo para una arquitectura diferente, sustituye `x86_64` por la arquitectura deseada.
+Para descargar para una arquitectura diferente, sustituir `x86_64` por la arquitectura deseada.
 
-- Dar permisos de ejecución
+- Dar permisos de ejecución:
 
 ```bash
 chmod +x $DOCKER_CONFIG/cli-plugins/docker-compose
 ```
 
-O, si lo has instalado par todo el sistema:
+O, si se ha instalado para todo el sistema:
 
 ```bash
 sudo chmod +x /usr/local/lib/docker/cli-plugins/docker-compose
 ```
 
-- Comprobar que se ha instalado correctamente
+- Comprobar que se ha instalado correctamente:
 
 ```bash
 docker compose version
 ```
 
-## 3. Gestionar imagenes
+## Gestionar imagenes
 
 Docker tiene un repositorio local que contiene las imagenes que vamos a usar en nuestro ordenador.
 
-- Puedes ver las imagenes disponibles en tu repositorio local mediante:
+- Para ver las imagenes disponibles en el repositorio local:
 
 ```bash
 docker images
@@ -100,11 +99,9 @@ Vamos a descargar una imagen del repositorio remoto al repositorio local:
 docker pull hello-world
 ```
 
-Pregunta:
+> ¿Con qué comando se suben imagenes a Docker Hub desde nuestro repositorio local?
 
-- ¿Con qué comando se suben imagenes a Docker Hub desde nuestro repositorio local?
-
-## 4. Ejecutar containers
+## Ejecutar containers
 
 En Docker, los containers se ejecutan a partir de una imagen.
 
@@ -114,9 +111,7 @@ En Docker, los containers se ejecutan a partir de una imagen.
 docker run hello-world
 ```
 
-Pregunta:
-
-- ¿Qué output nos da la ejecución del container?
+> ¿Qué output nos da la ejecución del container?
 
 - Ejecuta:
 
@@ -124,13 +119,15 @@ Pregunta:
 docker run -it ubuntu bash
 ```
 
-Preguntas:
+> ¿De dónde sale la imagen `ubuntu`?
 
-- ¿De dónde sale la imagen `ubuntu`?
-- ¿Qué diferencia hay entre `docker run` y `docker run -it`?
-- ¿Por qué ha cambiado el prompt de la terminal?
-- Si hacemos un listado mediante `ls`, ¿A qué maquina pertenecen los directorios?
-- ¿Qué output nos da el comando `docker ps -a`?
+> ¿Qué diferencia hay entre `docker run` y `docker run -it`?
+
+> ¿Por qué ha cambiado el prompt de la terminal?
+
+> Si hacemos un listado mediante `ls`, ¿A qué maquina pertenecen los directorios?
+
+> ¿Qué output nos da el comando `docker ps -a`?
 
 Para parar los contenedores, necesitamos su nombre o identificador:
 
@@ -147,11 +144,11 @@ docker ps -a
 docker images
 ```
 
-Preguntas:
+> ¿Qué diferencia hay entre parar y borrar un contenedor?
 
-- ¿Qué diferencia hay entre parar y borrar un contenedor?
-- ¿Cómo afecta a la imagen de la que ha surgido el contenedor?
-- ¿Cómo se borra una imagen?
+> ¿Cómo afecta a la imagen de la que ha surgido el contenedor?
+
+> ¿Cómo se borra una imagen?
 
 Vuelve a ejecutar un contenedor desde la imagen `ubuntu`:
 
@@ -165,11 +162,9 @@ En otra terminal:
 docker exec nombre_container ls
 ```
 
-Pregunta:
+> ¿Qué diferencia hay entre `run` y `exec`?
 
-- ¿Qué diferencia hay entre `run` y `exec`?
-
-## 5. Construir imagenes
+## Construir imagenes
 
 Para construir una imagen Docker necesitamos un Dockerfile. Un Dockerfile es un archivo de texto plano que le dice a Docker como tiene que construir la imagen.
 
@@ -182,9 +177,7 @@ Por ejemplo:
 
 ![Imagen Docker](docker_imagen.png)
 
-Pregunta:
-
-- Cuando ejecutemos un contenedor a partir de esta imagen, ¿Qué output vamos a obtener? ¿Por qué?
+> Cuando ejecutemos un contenedor a partir de esta imagen, ¿Qué output vamos a obtener? ¿Por qué?
 
 Vamos a construir una imagen a partir del [Dockerfile de este repositorio](Dockerfile):
 
@@ -206,10 +199,9 @@ docker images
 docker run nombre
 ```
 
-Preguntas:
+> ¿Qué output nos da al ejecutar el contenedor?
 
-- ¿Qué output nos da al ejecutar el contenedor?
-- ¿Cómo cambiarías el mensaje que se obtiene?
+> ¿Cómo cambiarías el mensaje que se obtiene?
 
 Docker nos permite montar directorios que son compartidos por el host y el contenedor, es decir que ambos pueden leer y escribir en esos directorios.
 
@@ -235,10 +227,7 @@ cat /app/msg2
 
 - En otra terminal, cambia el contenido de `dir-msg/msg2` y vuelve a ejecutar `cat /app/msg2` dentro del contenedor.
 
-Preguntas:
-
-- ¿Ha cambiado el contenido del archivo?
-- ¿Por qué?
+> ¿Ha cambiado el contenido del archivo? ¿Por qué?
 
 Los contenedores son, por definición, efímeros. Por lo tanto, los volúmenes en Docker son muy importantes ya que nos permiten persistir datos que de otra manera se perderían al borrar el contenedor (Como lágrimas en la lluvia).
 
@@ -248,7 +237,7 @@ A la hora de desarrollar aplicaciones que se van a desplegar mediante Docker es 
 2. Desarrollar y hacer pruebas.
 3. Cuando obtengamos una versión estable de la aplicación, añadirla al Dockerfile.
 
-## 6. Ejecutar servicios
+## Ejecutar servicios
 
 Mediante docker-compose podemos definir un grupo de servicios que se ejecuten a la vez de manera coordinada, basándose cada servicio en una imagen Docker. Teniendo en cuenta que hoy en dia muchas aplicaciones se basan en combinaciones de servicios (base de datos, servidor web, otros servidores, etc.), ésta es una característica muy importante.
 
