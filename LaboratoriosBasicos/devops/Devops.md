@@ -160,14 +160,6 @@ $ git push
 
 Además de `push` y `pull_request`, hay otros eventos que pueden disparar workflows:
 
-Disparar según calendario (cron):
-
-```yaml
-on:
-  schedule:
-    - cron: '0 2 * * *'  # Ejecuta diariamente a las 2 AM UTC
-```
-
 Disparar manualmente desde GitHub:
 
 ```yaml
