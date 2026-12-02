@@ -30,10 +30,10 @@ Clases y laboratorios de la asignatura Sistemas de Gestión de Seguridad de Sist
 
 No entran en examen pero son necesarios para completar la asignatura, ya que desarrollan temas que no se han visto antes en el grado.
 
-* [Git](LaboratoriosBasicos/Git.md)
-* [Docker](LaboratoriosBasicos/Docker.md)
-* DevOps
-* Maven
+* [Git](LaboratoriosBasicos/git/Git.md)
+* [Docker](LaboratoriosBasicos/docker/Docker.md)
+* [Maven](LaboratoriosBasicos/maven/Maven.md)
+* [DevOps](LaboratoriosBasicos/devops/Devops.md)
 
 ### Laboratorios de contenido 
 

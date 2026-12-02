@@ -142,16 +142,17 @@ $ mkdir -p .github/workflows
 ```
 
 3. Crea un archivo `.github/workflows/java-ci.yml` con el contenido del workflow anterior.
-4. Realiza un commit y push:
+4. Copia `pom.xml` y `src/` del laboratorio sobre Maven.
+5. Realiza un commit y push:
 
 ```bash
-$ git add .github/workflows/java-ci.yml
+$ git add .github/workflows/java-ci.yml pom.xml src/
 $ git commit -m "Add GitHub Actions CI workflow"
 $ git push
 ```
 
-5. Ve a la pestaña "Actions" en tu repositorio GitHub para ver cómo se ejecuta el workflow.
-6. Verifica que el workflow se completa correctamente.
+6. Ve a la pestaña "Actions" en tu repositorio GitHub para ver cómo se ejecuta el workflow.
+7. Verifica que el workflow se completa correctamente.
 
 ![GitHub actions](github-actions.png)
 
