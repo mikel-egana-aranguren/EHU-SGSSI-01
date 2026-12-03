@@ -24,7 +24,7 @@ Opciones; Proxy; Añadir:
 
 Con Firefox, ir a https://portswigger.net/. En Burp suite, en `Proxy`; `HTTP proxy`, deberían aparecer las peticiones HTTP hechas hasta el momento. Se puede elegir una petición y con `ctrl+r` ponerla en `Repeater`, que sirve para re-enviar peticiones modificadas. La función `Intruder` sirve para ataques de fuerza bruta. La función `Target` sirve para limitar las peticiones que aparecen en el historial.  
 
-## Injección SQL en Portswigger labs
+## Inyección SQL en Portswigger labs
 
 Con Firefox, crear una cuenta gratuita en [PortSwigger](https://portswigger.net/). Ir a los [laboratorios](https://portswigger.net/web-security/all-labs) y elegir "SQL injection vulnerability allowing login bypass" (Pulsar "Access the lab"). Debería aparecer esta pantalla:
 
@@ -54,7 +54,7 @@ Sigue respondiendo con `200`. Sin embargo, si añadimos una comilla (`'`) al fin
 csrf=5xxDNRxRIDt4NVCZ62ne6CIyDsUn2Jjl&username=test'&password=test
 ```
 
-El servidor responde con `500` (Internal Server Error). Esto en cualquier Web ya indica que podría ser susceptible a un ataque por Injección SQL. Si sucede en el campo de contraseña, quiere decir que las contraseñas no se almacenan resumidas en hashes.
+El servidor responde con `500` (Internal Server Error). Esto en cualquier Web ya indica que podría ser susceptible a un ataque por inyección SQL. Si sucede en el campo de contraseña, quiere decir que las contraseñas no se almacenan resumidas en hashes.
 
 Poniendo un `'-- -` detrás del nombre de usuario, estamos comentando el resto de la consulta SQL:
 
