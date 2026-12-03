@@ -191,6 +191,62 @@ mvn clean package
 java -cp target/classes:$HOME/.m2/repository/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar com.example.App
 ```
 
+Una de las librerías más utilizadas en aplicaciones Java es Apache Log4j, que permite registrar mensajes de depuración, información, advertencias y errores. Los sistemas de logging son fundamentales para diagnosticar problemas y monitorizar aplicaciones en producción. Añade la dependencia Log4j al pom.xml:
+
+```xml
+<dependencies>
+
+    <dependency>
+        <groupId>org.apache.logging.log4j</groupId>
+        <artifactId>log4j-api</artifactId>
+        <version>2.14.1</version>
+    </dependency>
+
+    <dependency>
+        <groupId>org.apache.logging.log4j</groupId>
+        <artifactId>log4j-core</artifactId>
+        <version>2.14.1</version>
+    </dependency>
+
+</dependencies>
+```
+
+Añade el siqguiente código al programa (Tendrás que refactorizarlo):
+
+```java
+import org.apache.logging.log4j.LogManager; 
+import org.apache.logging.log4j.Logger;
+
+public class App {
+
+private static final Logger logger = LogManager.getLogger(App.class);
+
+  public static void main(String[] args) {
+
+    logger.info("La aplicación se ha iniciado");
+
+    String usuario = "alumno";
+
+    logger.info("Usuario conectado: {}", usuario);
+
+    logger.warn("Ejemplo de mensaje de advertencia");
+
+    logger.error("Ejemplo de mensaje de error");
+  }
+}
+```
+
+Para ejecutar hay que añadir el jar de Log4j al classpath: 
+
+```bash
+$ mvn clean package
+$ java -cp target/classes:\
+$HOME/.m2/repository/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar:\
+$HOME/.m2/repository/org/apache/logging/log4j/log4j-api/2.14.1/log4j-api-2.14.1.jar:\
+$HOME/.m2/repository/org/apache/logging/log4j/log4j-core/2.14.1/log4j-core-2.14.1.jar \
+com.example.App
+```
+
 ## Más información
 
 [Maven Official Documentation](https://maven.apache.org/).
