@@ -109,7 +109,7 @@ bitcoin-cli listdescriptors true
 
 > En el campo `desc`, ¿Qué parte corresponde a la clave privada maestra (empieza por `tprv`)? Si alguien obtiene esa clave, ¿Qué puede hacer con los fondos asociados a todas las direcciones del monedero?
 
-## Mineria y prueba de trabajo
+## Minería y prueba de trabajo
 
 En `regtest` no hay otros mineros con los que competir, así que podemos pedirle directamente al nodo que mine bloques y que la recompensa de cada bloque vaya a una dirección concreta:
 
