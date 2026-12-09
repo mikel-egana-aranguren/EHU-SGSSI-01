@@ -1,7 +1,7 @@
 ---
 marp: true
 paginate: true
-header: "** TITLE **" 
+header: "**TITLE**" 
 footer: "![width:200px](../common_pictures/ehu.png)"
 style: |
   section {
