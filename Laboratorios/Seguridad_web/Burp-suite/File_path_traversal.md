@@ -61,7 +61,7 @@ La peticion `.%2f..%2f..%2fetc/passwd` sigue fallando, por que el servidor se as
 
 ![File Path Traversal % encode](Filepath_traversal_9.png)
 
-Vemos que se codifica con "25". Aplicándolo (`..%252f..%252f..%252fetc/passwd`) obtenemos acceso al archivo, ya que el servidor lo interpreta como `../../../fetc/passwd`
+Vemos que se codifica con "25". Aplicándolo (`..%252f..%252f..%252fetc/passwd`) obtenemos acceso al archivo, ya que el servidor lo interpreta como `../../../etc/passwd`
 
 ![File Path Traversal Solved](Filepath_traversal_10.png)
 
