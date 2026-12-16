@@ -14,7 +14,7 @@ Usaremos herramientas sobre código y dependencias propios. No incluyas contrase
 
 ## Preparar el proyecto
 
-Crea un repositorio en GitHub llamado devsecops-demo y clonalo. Comprueba que tienes Python 3 y Docker:
+Crea un repositorio en GitHub llamado devsecops-demo y clónalo. Comprueba que tienes Python 3 y Docker:
 
 ```bash
 python3 --version
@@ -28,7 +28,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-Asegurate de que aparece `(.venv)` en la terminal, antes del prompt:
+Asegúrate de que aparece `(.venv)` en la terminal, antes del prompt:
 
 ```bash
 [bgpegarm@U113356 DevSecOpsDemo]$ source .venv/bin/activate
