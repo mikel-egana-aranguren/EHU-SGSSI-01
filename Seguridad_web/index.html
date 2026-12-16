@@ -340,7 +340,7 @@
 
     <!-- <section class="slide">
         <h2>Fallos criptográficos: ejemplos</h2>
-        <p>Una aplicación usa la función por defecto de la base de datos para encriptar datos. Sin embargo estos datos se desencriptan automáticamente al consultarlos, permitiendo el acceso si por ejemplo hay un ataque de Injección SQL</p> 
+        <p>Una aplicación usa la función por defecto de la base de datos para encriptar datos. Sin embargo estos datos se desencriptan automáticamente al consultarlos, permitiendo el acceso si por ejemplo hay un ataque de Inyección SQL</p> 
     </section>
 
     <section class="slide">
@@ -360,12 +360,12 @@
     </section>
 
     <section class="slide">
-        <h2>Injección</h2>
+        <h2>Inyección</h2>
          <a href="https://top10.owasp.org/2025/A05_2025-Injection/">Injection (A05:2025 Injection)</a>
     </section>
 
     <section class="slide">
-        <h2>Injección</h2>
+        <h2>Inyección</h2>
         Una aplicación es vulnerable si:
         <ul>
             <li>Los datos que provee el usuario no se validan, filtran, o limpian</li>
@@ -376,18 +376,18 @@
     </section>
 
     <section class="slide">
-        <h2>Injección SQL</h2>
+        <h2>Inyección SQL</h2>
         <p><img  style="border: 1px solid #555;"  src="pictures-sgssi-01/boy.png" alt="Bobby tables" width="90%"></p>
         <p style="text-align:left;font-size:30%;"><a href="https://xkcd.com/327/">https://xkcd.com/327/</a></p>
     </section>
 
     <section class="slide">
-        <h2>(Injección en LLMs)</h2>
+        <h2>(Inyección en LLMs)</h2>
         <a href="https://simonwillison.net/2023/Oct/14/multi-modal-prompt-injection/">Multi-modal prompt injection image attacks against GPT-4V</a>
     </section>
 
     <section class="slide">
-        <h2>Injección SQL</h2>
+        <h2>Inyección SQL</h2>
         <pre><code>
 txtUserId = getRequestString("UserId");
 txtSQL = "SELECT * FROM Users 
@@ -396,7 +396,7 @@ WHERE UserId = " + txtUserId;
     </section>
 
     <section class="slide">
-        <h2>Injección SQL</h2>
+        <h2>Inyección SQL</h2>
         Input web: <code>105 OR 1=1</code>
         <pre><code>SELECT * FROM Users WHERE UserId = 105 OR 1=1;
         </code></pre>
@@ -440,7 +440,7 @@ String name = p.FirstName;
     </section>
 
     <section class="slide">
-        <h2>Injección: detección de vulnerabilidad</h2>
+        <h2>Inyección: detección de vulnerabilidad</h2>
         <p>Revisión del código fuente</p>
         <p>Testeo automatizado de inputs en forma de parámetros, cabeceras HTTP, URLs, cookies, JSON, y XML</p>
         <p>Application Security Testing en pipelines de <a href="https://github.com/mikel-egana-aranguren/Transparent-Relations-Ontology/blob/main/.github/workflows/robot.yml">Integración Continua</a>/Despliegue Continuo</p>
@@ -448,7 +448,7 @@ String name = p.FirstName;
     </section>
 
     <section class="slide">
-        <h2>Injección: prevención</h2>
+        <h2>Inyección: prevención</h2>
         <p>Usar APIs seguras que no usen el intérprete. Si no es posible, usar llamadas parametrizadas u ORM</p>
         <p>Validar los inputs</p>
         <p>"Escapar" todos los caracteres especiales posibles</p>
@@ -456,7 +456,7 @@ String name = p.FirstName;
     </section>
 
     <section class="slide">
-        <h2>Injección</h2>
+        <h2>Inyección</h2>
         <ul>
             <li><a href="https://cwe.mitre.org/data/definitions/79.html">CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')</a></li>
             <li><a href="https://cwe.mitre.org/data/definitions/89.html">CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')</a></li>
