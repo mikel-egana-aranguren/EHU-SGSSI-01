@@ -84,7 +84,7 @@ Crear la instancia. Visitar `http://IP_EXTERNA_SERVIDOR_WEB/cgi-bin/index.py` y 
 
 ## Crear la base de datos (Cloud SQL)
 
-Ir a `Cloud SQL` > `Instances` > `Create free instance` (Cloud SQL gratis durante 30 dias) > `MySQL`:
+Ir a `Cloud SQL` > `Instances` > `Create free instance` (Cloud SQL gratis durante 30 días) > `MySQL`:
 
 - Database Engine: `MySQL`.
 - Instance ID: `phonebook-db`.
